@@ -1,8 +1,8 @@
 Welcome to the pokecrystal2 wiki!
 
 * [New Pokemon](New-Pokemon)
-* Changed Pokemon
-* New Moves
+* [Changed Pokemon](Changed Pokemon)
+* [New Moves](New Moves)
 * Changed Moves
 * Level Up Moves
 * TM Moves
