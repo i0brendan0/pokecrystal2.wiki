@@ -1,6 +1,6 @@
 Welcome to the pokecrystal2 wiki!
 
-* New Pokemon
+* [New Pokemon]New Pokemon
 * Changed Pokemon
 * New Moves
 * Changed Moves
