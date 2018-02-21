@@ -1,4 +1,5 @@
 ## Missingno
+![](https://www.mediafire.com/convkey/e16e/znopo31f0xas5rw6g.jpg)
 * Types : ??? / ???
 * HP : 106
 * Attack : 155
