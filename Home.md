@@ -3,14 +3,14 @@ Welcome to the pokecrystal2 wiki!
 * [New Pokemon](New-Pokemon)
 * [Changed Pokemon](Changed-Pokemon)
 * [New Moves](New-Moves)
-* Changed Moves
-* Level Up Moves
-* TM Moves
-* Egg Moves
-* New Locations
-* Legendary Pokemon
-* Mom Items
-* Unown
-* Type Chart
-* New Items
-* Changed Trainers
+* [Changed Moves](Changed-Moves)
+* [Level Up Moves](Level-Up-Moves)
+* [TM Moves](TM-Moves)
+* [Egg Moves](Egg-Moves)
+* [New Locations](New-Locations)
+* [Legendary Pokemon](Legendary-Pokemon)
+* [Mom Items](Mom-Items)
+* [Unown](Unown)
+* [Type Chart](Type-Chart)
+* [New Items](New-Items)
+* [Changed Trainers](Changed-Trainers)
