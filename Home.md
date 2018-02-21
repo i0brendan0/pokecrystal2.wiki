@@ -1,6 +1,7 @@
 Welcome to the pokecrystal2 wiki!
 ## Pokemon
 * [New Pokemon](New-Pokemon)
+  * [Missingno](New-Pokemon#missingno)
 * [Changed Pokemon](Changed-Pokemon)
 * [Unown](Unown)
 ## Moves
