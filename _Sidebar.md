@@ -1,1 +1,1 @@
-[Pokemon](Home#Pokemon)
+[Pokemon](home#pokemon)
